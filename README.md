@@ -1,3 +1,5 @@
+**English** | [Türkçe](README.tr.md)
+
 # RAC-LAB ROVER — Autonomous Unmanned Ground Vehicle
 
 **TEKNOFEST 2026 Unmanned Ground Vehicle (UGV) Competition · Best Design Award**
